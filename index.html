@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MR Hacker - منصة الأمن السيبراني</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-background">
+            <div class="code-rain"></div>
+            <div class="hacker-codes"></div>
+            <div class="blood-drops"></div>
+            <div class="matrix-code"></div>
+            <div class="binary-stream"></div>
+            <div class="cyber-symbols"></div>
+            <div class="data-flow"></div>
+            <div class="security-lines"></div>
+            <div class="hacker-matrix"></div>
+        </div>
+        
+        <div class="loading-container">
+            <div class="loading-numbers">
+                <span class="number">101010101101</span>
+                <span class="number">1010111010101011</span>
+                <span class="number">10110101</span>
+                <span class="number">1010101011010101</span>
+                <span class="number">10110101011</span>
+                <span class="number">101010110110101</span>
+                <span class="number">101001110101</span>
+                <span class="number">1010111010101011</span>
+                <span class="number">1010101110101</span>
+                <span class="number">1010101011010101</span>
+                <span class="number">101001011011</span>
+                <span class="number">101010110110101</span>
+                <span class="number">1010101011010101</span>
+                <span class="number">1010110101011</span>
+                <span class="number">101010110110101</span>
+                
+            </div>
+            
+            <div class="loading-text">
+                <h1 class="loading-title">INITIALIZING SYSTEM...</h1>
+                <div class="loading-subtitle">MR HACKER PROTOCOL ACTIVATED</div>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <div class="progress-text">LOADING...</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Logo Reveal -->
+        <div id="logo-reveal" class="hidden">
+            <div class="logo-container-3d">
+                <h1 class="main-logo-3d">MR</h1>
+                <div class="logo-effects-3d">
+                    <div class="electric-ring-3d"></div>
+                    <div class="electric-ring-3d"></div>
+                    <div class="electric-ring-3d"></div>
+                    <div class="electric-ring-3d"></div>
+                </div>
+                <div class="logo-subtitle">CYBER SECURITY MASTER</div>
+            </div>
+        </div>
+        
+        <!-- Blood Transition -->
+        <div id="blood-transition" class="hidden">
+            <div class="blood-overlay"></div>
+            <div class="blood-drips"></div>
+        </div>
+    </div>
+
+    <!-- Login Screen -->
+    <div id="login-screen" class="hidden">
+        <div class="login-container">
+            <div class="login-header">
+                <div class="login-logo">
+                    <span class="logo-text">MR</span>
+                    <div class="logo-electricity"></div>
+                </div>
+                <h1>منصة الأمن السيبراني</h1>
+                <p>أدخل إلى عالم التكنولوجيا المتقدمة</p>
+            </div>
+            
+            <div class="login-tabs">
+                <button class="tab-btn active" data-tab="login">تسجيل الدخول</button>
+                <button class="tab-btn" data-tab="register">إنشاء حساب</button>
+            </div>
+            
+            <div class="forms-wrapper">
+                <!-- Login Form -->
+                <div id="login-form-container" class="form-container active">
+                <div class="terminal-container">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="btn red"></span>
+                            <span class="btn yellow"></span>
+                            <span class="btn green"></span>
+                        </div>
+                        <div class="terminal-title">MR_HACKER_LOGIN.exe</div>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-line">
+                            <span class="prompt">MR@HACKER:~$</span>
+                            <span class="command">./login.sh</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="output">تم تشغيل نظام تسجيل الدخول...</span>
+                        </div>
+                        <form id="login-form" class="terminal-form">
+                            <div class="terminal-line">
+                                <span class="prompt">Username:</span>
+                                <input type="text" id="username" class="terminal-input" autocomplete="off" placeholder="أدخل اسم المستخدم">
+                            </div>
+                            <div class="terminal-line">
+                                <span class="prompt">Password:</span>
+                                <input type="password" id="password" class="terminal-input" autocomplete="off" placeholder="أدخل كلمة المرور">
+                            </div>
+                            <div class="terminal-line">
+                                <button type="submit" class="terminal-btn">[ENTER]</button>
+                            </div>
+                        </form>
+                        <div id="login-error" class="error-message hidden"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Register Form -->
+            <div id="register-form-container" class="form-container">
+                <div class="terminal-container">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="btn red"></span>
+                            <span class="btn yellow"></span>
+                            <span class="btn green"></span>
+                        </div>
+                        <div class="terminal-title">MR_HACKER_REGISTER.exe</div>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-line">
+                            <span class="prompt">MR@HACKER:~$</span>
+                            <span class="command">./register.sh</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="output">تم تشغيل نظام إنشاء الحساب...</span>
+                        </div>
+                        <form id="register-form" class="terminal-form">
+                            <div class="terminal-line">
+                                <span class="prompt">Full Name:</span>
+                                <input type="text" id="register-name" class="terminal-input" autocomplete="off" placeholder="أدخل اسمك الكامل">
+                            </div>
+                            <div class="terminal-line">
+                                <span class="prompt">Username:</span>
+                                <input type="text" id="register-username" class="terminal-input" autocomplete="off" placeholder="أدخل اسم المستخدم">
+                            </div>
+                            <div class="terminal-line">
+                                <span class="prompt">Email:</span>
+                                <input type="email" id="register-email" class="terminal-input" autocomplete="off" placeholder="أدخل البريد الإلكتروني">
+                            </div>
+                            <div class="terminal-line">
+                                <span class="prompt">Password:</span>
+                                <input type="password" id="register-password" class="terminal-input" autocomplete="off" placeholder="أدخل كلمة المرور">
+                            </div>
+                            <div class="terminal-line">
+                                <span class="prompt">Confirm:</span>
+                                <input type="password" id="register-confirm" class="terminal-input" autocomplete="off" placeholder="أكد كلمة المرور">
+                            </div>
+                            <div class="terminal-line">
+                                <button type="submit" class="terminal-btn">[CREATE]</button>
+                            </div>
+                        </form>
+                        <div id="register-error" class="error-message hidden"></div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Website -->
+    <div id="main-website" class="hidden">
+        <!-- 3D Background Effects -->
+        <div class="background-3d">
+            <div class="floating-cubes"></div>
+            <div class="hacker-symbols"></div>
+            <div class="cyber-grid"></div>
+            <div class="data-streams"></div>
+            <div class="security-particles"></div>
+            <div class="hacker-waves"></div>
+            <div class="cyber-rings"></div>
+        </div>
+        
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <span class="logo-text">MR</span>
+                    <div class="logo-electricity"></div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                    <li><a href="#programming" class="nav-link">البرمجة</a></li>
+                    <li><a href="#cybersecurity" class="nav-link">الأمن السيبراني</a></li>
+                    <li><a href="#tools" class="nav-link">الأدوات</a></li>
+                    <li><a href="#admin" class="nav-link admin-link">لوحة التحكم</a></li>
+                    <li><a href="#" class="nav-link logout-link">تسجيل الخروج</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-background">
+                <div class="code-matrix"></div>
+                <div class="electric-effects"></div>
+            </div>
+            <div class="hero-content">
+                <div class="logo-container">
+                    <h1 class="main-logo">MR</h1>
+                    <div class="logo-effects">
+                        <div class="electric-ring"></div>
+                        <div class="electric-ring"></div>
+                        <div class="electric-ring"></div>
+                    </div>
+                </div>
+                <h2 class="hero-title">أقوى منصة للأمن السيبراني</h2>
+                <p class="hero-subtitle">حيث تلتقي التكنولوجيا المتقدمة مع الأمان المطلق</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">99.9%</span>
+                        <span class="stat-label">معدل الأمان</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">1000+</span>
+                        <span class="stat-label">مشروع مكتمل</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">مراقبة مستمرة</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programming Section -->
+        <section id="programming" class="section">
+            <div class="container">
+                <h2 class="section-title">قسم البرمجة</h2>
+                <div class="programming-grid">
+                    <div class="programming-card">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>تطوير التطبيقات</h3>
+                        <p>تطوير تطبيقات ويب وتطبيقات سطح المكتب باستخدام أحدث التقنيات</p>
+                        <div class="video-container">
+                            <video controls>
+                                <source src="videos/programming1.mp4" type="video/mp4">
+                                متصفحك لا يدعم تشغيل الفيديو
+                            </video>
+                        </div>
+                    </div>
+                    <div class="programming-card">
+                        <div class="card-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>تطوير الهواتف</h3>
+                        <p>تطوير تطبيقات الهواتف الذكية لأنظمة Android و iOS</p>
+                        <div class="video-container">
+                            <video controls>
+                                <source src="videos/programming2.mp4" type="video/mp4">
+                                متصفحك لا يدعم تشغيل الفيديو
+                            </video>
+                        </div>
+                    </div>
+                    <div class="programming-card">
+                        <div class="card-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>قواعد البيانات</h3>
+                        <p>تصميم وإدارة قواعد البيانات المتقدمة والحلول السحابية</p>
+                        <div class="video-container">
+                            <video controls>
+                                <source src="videos/programming3.mp4" type="video/mp4">
+                                متصفحك لا يدعم تشغيل الفيديو
+                            </video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cybersecurity Section -->
+        <section id="cybersecurity" class="section">
+            <div class="container">
+                <h2 class="section-title">قسم الأمن السيبراني</h2>
+                <div class="cybersecurity-grid">
+                    <div class="cybersecurity-card">
+                        <div class="card-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>اختبار الاختراق</h3>
+                        <p>اختبارات شاملة لاختراق الأنظمة واكتشاف الثغرات الأمنية</p>
+                        <div class="video-container">
+                            <video controls>
+                                <source src="videos/cybersecurity1.mp4" type="video/mp4">
+                                متصفحك لا يدعم تشغيل الفيديو
+                            </video>
+                        </div>
+                    </div>
+                    <div class="cybersecurity-card">
+                        <div class="card-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3>حماية البيانات</h3>
+                        <p>حلول متقدمة لحماية البيانات الحساسة من التهديدات السيبرانية</p>
+                        <div class="video-container">
+                            <video controls>
+                                <source src="videos/cybersecurity2.mp4" type="video/mp4">
+                                متصفحك لا يدعم تشغيل الفيديو
+                            </video>
+                        </div>
+                    </div>
+                    <div class="cybersecurity-card">
+                        <div class="card-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>مراقبة الشبكة</h3>
+                        <p>أنظمة مراقبة متقدمة للشبكات والكشف عن التهديدات في الوقت الفعلي</p>
+                        <div class="video-container">
+                            <video controls>
+                                <source src="videos/cybersecurity3.mp4" type="video/mp4">
+                                متصفحك لا يدعم تشغيل الفيديو
+                            </video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools Section -->
+        <section id="tools" class="section">
+            <div class="container">
+                <h2 class="section-title">أدوات الأمن السيبراني</h2>
+                <div class="tools-grid">
+                    <!-- Encryption Tool -->
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <i class="fas fa-lock"></i>
+                            <h3>أداة التشفير المتقدمة</h3>
+                        </div>
+                        <div class="tool-content">
+                            <div class="encryption-tabs">
+                                <button class="tool-tab active" data-tool="encrypt">تشفير</button>
+                                <button class="tool-tab" data-tool="decrypt">فك التشفير</button>
+                            </div>
+                            
+                            <div id="encrypt-tool" class="tool-panel active">
+                                <div class="input-group">
+                                    <label for="encrypt-text">النص المراد تشفيره:</label>
+                                    <textarea id="encrypt-text" placeholder="أدخل النص هنا..."></textarea>
+                                </div>
+                                <div class="input-group">
+                                    <label for="encrypt-key">مفتاح التشفير:</label>
+                                    <input type="text" id="encrypt-key" placeholder="أدخل المفتاح...">
+                                </div>
+                                <button id="encrypt-btn" class="tool-btn">تشفير</button>
+                                <div class="result-group">
+                                    <label>النص المشفر:</label>
+                                    <textarea id="encrypted-result" readonly></textarea>
+                                </div>
+                            </div>
+                            
+                            <div id="decrypt-tool" class="tool-panel">
+                                <div class="input-group">
+                                    <label for="decrypt-text">النص المشفر:</label>
+                                    <textarea id="decrypt-text" placeholder="أدخل النص المشفر هنا..."></textarea>
+                                </div>
+                                <div class="input-group">
+                                    <label for="decrypt-key">مفتاح فك التشفير:</label>
+                                    <input type="text" id="decrypt-key" placeholder="أدخل المفتاح...">
+                                </div>
+                                <button id="decrypt-btn" class="tool-btn">فك التشفير</button>
+                                <div class="result-group">
+                                    <label>النص الأصلي:</label>
+                                    <textarea id="decrypted-result" readonly></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Password Generator -->
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <i class="fas fa-key"></i>
+                            <h3>مولد كلمات المرور</h3>
+                        </div>
+                        <div class="tool-content">
+                            <div class="input-group">
+                                <label for="password-length">طول كلمة المرور:</label>
+                                <input type="range" id="password-length" min="8" max="50" value="16">
+                                <span id="length-value">16</span>
+                            </div>
+                            <div class="checkbox-group">
+                                <label><input type="checkbox" id="include-uppercase" checked> أحرف كبيرة</label>
+                                <label><input type="checkbox" id="include-lowercase" checked> أحرف صغيرة</label>
+                                <label><input type="checkbox" id="include-numbers" checked> أرقام</label>
+                                <label><input type="checkbox" id="include-symbols" checked> رموز خاصة</label>
+                            </div>
+                            <button id="generate-password" class="tool-btn">توليد كلمة مرور</button>
+                            <div class="result-group">
+                                <label>كلمة المرور المولدة:</label>
+                                <div class="password-result">
+                                    <input type="text" id="generated-password" readonly>
+                                    <button id="copy-password" class="copy-btn">نسخ</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Hash Generator -->
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <i class="fas fa-fingerprint"></i>
+                            <h3>مولد التجزئة (Hash)</h3>
+                        </div>
+                        <div class="tool-content">
+                            <div class="input-group">
+                                <label for="hash-text">النص المراد تجزئته:</label>
+                                <textarea id="hash-text" placeholder="أدخل النص هنا..."></textarea>
+                            </div>
+                            <div class="input-group">
+                                <label for="hash-algorithm">خوارزمية التجزئة:</label>
+                                <select id="hash-algorithm">
+                                    <option value="md5">MD5</option>
+                                    <option value="sha1">SHA-1</option>
+                                    <option value="sha256">SHA-256</option>
+                                    <option value="sha512">SHA-512</option>
+                                </select>
+                            </div>
+                            <button id="generate-hash" class="tool-btn">توليد التجزئة</button>
+                            <div class="result-group">
+                                <label>نتيجة التجزئة:</label>
+                                <textarea id="hash-result" readonly></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- IP Scanner -->
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <i class="fas fa-network-wired"></i>
+                            <h3>ماسح الشبكة</h3>
+                        </div>
+                        <div class="tool-content">
+                            <div class="input-group">
+                                <label for="ip-range">نطاق IP:</label>
+                                <input type="text" id="ip-range" placeholder="192.168.1.1-192.168.1.254">
+                            </div>
+                            <div class="input-group">
+                                <label for="scan-ports">المنافذ المطلوب فحصها:</label>
+                                <input type="text" id="scan-ports" placeholder="80,443,22,21,25" value="80,443,22,21,25">
+                            </div>
+                            <button id="start-scan" class="tool-btn">بدء الفحص</button>
+                            <div class="result-group">
+                                <label>نتائج الفحص:</label>
+                                <div id="scan-results" class="scan-results"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Text Analyzer -->
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <i class="fas fa-search"></i>
+                            <h3>محلل النصوص</h3>
+                        </div>
+                        <div class="tool-content">
+                            <div class="input-group">
+                                <label for="analyze-text">النص المراد تحليله:</label>
+                                <textarea id="analyze-text" placeholder="أدخل النص هنا..."></textarea>
+                            </div>
+                            <button id="analyze-text-btn" class="tool-btn">تحليل النص</button>
+                            <div class="result-group">
+                                <label>نتائج التحليل:</label>
+                                <div id="text-analysis" class="analysis-results"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Base64 Encoder/Decoder -->
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <i class="fas fa-code"></i>
+                            <h3>Base64 Encoder/Decoder</h3>
+                        </div>
+                        <div class="tool-content">
+                            <div class="tool-tabs">
+                                <button class="tool-tab active" data-tool="encode">تشفير</button>
+                                <button class="tool-tab" data-tool="decode">فك التشفير</button>
+                            </div>
+                            
+                            <div id="encode-tool" class="tool-panel active">
+                                <div class="input-group">
+                                    <label for="encode-text">النص المراد تشفيره:</label>
+                                    <textarea id="encode-text" placeholder="أدخل النص هنا..."></textarea>
+                                </div>
+                                <button id="encode-btn" class="tool-btn">تشفير Base64</button>
+                                <div class="result-group">
+                                    <label>النص المشفر:</label>
+                                    <textarea id="encoded-result" readonly></textarea>
+                                </div>
+                            </div>
+                            
+                            <div id="decode-tool" class="tool-panel">
+                                <div class="input-group">
+                                    <label for="decode-text">النص المشفر:</label>
+                                    <textarea id="decode-text" placeholder="أدخل النص المشفر هنا..."></textarea>
+                                </div>
+                                <button id="decode-btn" class="tool-btn">فك التشفير Base64</button>
+                                <div class="result-group">
+                                    <label>النص الأصلي:</label>
+                                    <textarea id="decoded-result" readonly></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- URL Encoder/Decoder -->
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <i class="fas fa-link"></i>
+                            <h3>URL Encoder/Decoder</h3>
+                        </div>
+                        <div class="tool-content">
+                            <div class="tool-tabs">
+                                <button class="tool-tab active" data-tool="url-encode">تشفير</button>
+                                <button class="tool-tab" data-tool="url-decode">فك التشفير</button>
+                            </div>
+                            <div id="url-encode-tool" class="tool-panel active">
+                                <div class="input-group">
+                                    <label for="url-encode-text">النص:</label>
+                                    <textarea id="url-encode-text" placeholder="أدخل النص"></textarea>
+                                </div>
+                                <button id="url-encode-btn" class="tool-btn">تشفير URL</button>
+                                <div class="result-group">
+                                    <label>النتيجة:</label>
+                                    <textarea id="url-encoded-result" readonly></textarea>
+                                </div>
+                            </div>
+                            <div id="url-decode-tool" class="tool-panel">
+                                <div class="input-group">
+                                    <label for="url-decode-text">النص:</label>
+                                    <textarea id="url-decode-text" placeholder="أدخل النص المشفر"></textarea>
+                                </div>
+                                <button id="url-decode-btn" class="tool-btn">فك التشفير URL</button>
+                                <div class="result-group">
+                                    <label>النتيجة:</label>
+                                    <textarea id="url-decoded-result" readonly></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- JWT Encoder/Decoder -->
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <i class="fas fa-id-badge"></i>
+                            <h3>JWT Encoder/Decoder</h3>
+                        </div>
+                        <div class="tool-content">
+                            <div class="tool-tabs">
+                                <button class="tool-tab active" data-tool="jwt-encode">Encode</button>
+                                <button class="tool-tab" data-tool="jwt-decode">Decode</button>
+                            </div>
+                            <div id="jwt-encode-tool" class="tool-panel active">
+                                <div class="input-group">
+                                    <label for="jwt-header">Header (JSON):</label>
+                                    <textarea id="jwt-header" placeholder='{"alg":"HS256","typ":"JWT"}'></textarea>
+                                </div>
+                                <div class="input-group">
+                                    <label for="jwt-payload">Payload (JSON):</label>
+                                    <textarea id="jwt-payload" placeholder='{"sub":"1234567890","name":"John Doe"}'></textarea>
+                                </div>
+                                <div class="input-group">
+                                    <label for="jwt-secret">Secret:</label>
+                                    <input id="jwt-secret" type="text" placeholder="ادخل السر">
+                                </div>
+                                <button id="jwt-encode-btn" class="tool-btn">توليد JWT (غير موقّع آمن)</button>
+                                <div class="result-group">
+                                    <label>JWT:</label>
+                                    <textarea id="jwt-result" readonly></textarea>
+                                </div>
+                            </div>
+                            <div id="jwt-decode-tool" class="tool-panel">
+                                <div class="input-group">
+                                    <label for="jwt-input">JWT:</label>
+                                    <textarea id="jwt-input" placeholder="أدخل الـ JWT"></textarea>
+                                </div>
+                                <button id="jwt-decode-btn" class="tool-btn">تحليل JWT</button>
+                                <div class="result-group">
+                                    <label>Header + Payload:</label>
+                                    <textarea id="jwt-decoded" readonly></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admin Panel -->
+        <section id="admin" class="section admin-section hidden">
+            <div class="container">
+                <h2 class="section-title">لوحة التحكم الإدارية</h2>
+                <div class="admin-dashboard">
+                    <div class="admin-stats">
+                        <div class="admin-stat">
+                            <h3>المستخدمون المسجلون</h3>
+                            <span id="registered-users">0</span>
+                        </div>
+                        <div class="admin-stat">
+                            <h3>المستخدمون المتصلون</h3>
+                            <span id="online-users">0</span>
+                        </div>
+                        <div class="admin-stat">
+                            <h3>إجمالي الزيارات</h3>
+                            <span id="total-visits">0</span>
+                        </div>
+                    </div>
+                    
+                    <div class="admin-controls">
+                        <h3>إدارة الأقسام</h3>
+                        <div class="control-group">
+                            <input type="text" id="new-section" placeholder="اسم القسم الجديد">
+                            <button id="add-section">إضافة قسم</button>
+                        </div>
+                        <div class="control-group">
+                            <input type="text" id="new-video" placeholder="رابط الفيديو">
+                            <select id="section-select">
+                                <option value="programming">البرمجة</option>
+                                <option value="cybersecurity">الأمن السيبراني</option>
+                            </select>
+                            <button id="add-video">إضافة فيديو</button>
+                        </div>
+
+                        <h3>إدارة المستخدمين والأدوار</h3>
+                        <div class="control-group">
+                            <select id="role-user-select"></select>
+                            <select id="role-select">
+                                <option value="user">User</option>
+                                <option value="moderator">Moderator</option>
+                                <option value="admin">Admin</option>
+                            </select>
+                            <button id="set-role-btn">تعيين الدور</button>
+                        </div>
+                    </div>
+                    
+                    <div class="user-activity">
+                        <h3>نشاط المستخدمين</h3>
+                        <div id="activity-log" class="activity-log">
+                            <!-- Activity logs will be added here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

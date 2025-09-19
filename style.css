@@ -1,0 +1,2407 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+* {
+    will-change: auto;
+}
+
+body {
+    font-family: 'Share Tech Mono', monospace;
+    background: #000;
+    color: #00ff00;
+    overflow-x: hidden;
+    direction: rtl;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    height: 100%;
+    overflow: hidden;
+}
+
+html, body {
+    height: auto !important;
+    overflow-x: hidden;
+    overflow-y: auto !important;
+    overscroll-behavior: auto !important;
+    touch-action: auto !important;
+}
+
+body {
+    height: auto !important;
+    overflow-x: hidden;
+    overflow-y: auto !important;
+    overscroll-behavior: auto !important;
+    touch-action: auto !important;
+}
+
+/* Loading Screen */
+#loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    overflow: hidden;
+}
+
+.loading-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.code-rain {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="20" font-family="monospace" font-size="8" fill="%2300ff00" opacity="0.2">01010101</text></svg>') repeat;
+    animation: matrixFall 3s linear infinite;
+}
+
+.hacker-codes {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="20" font-family="monospace" font-size="6" fill="%23ff0000" opacity="0.1">HACK</text></svg>') repeat;
+    animation: codeScroll 4s linear infinite;
+}
+
+.blood-drops {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 20% 20%, rgba(139, 0, 0, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(139, 0, 0, 0.1) 0%, transparent 50%);
+    animation: bloodDrip 5s ease-in-out infinite;
+}
+
+.matrix-code {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="20" font-family="monospace" font-size="4" fill="%238B0000" opacity="0.08">01010101</text></svg>') repeat;
+    animation: matrixFall 4s linear infinite;
+}
+
+.binary-stream {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="20" font-family="monospace" font-size="3" fill="%2300ff00" opacity="0.05">10101010</text></svg>') repeat;
+    animation: codeScroll 6s linear infinite;
+}
+
+.cyber-symbols {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="20" font-family="monospace" font-size="5" fill="%23A52A2A" opacity="0.06">MR</text></svg>') repeat;
+    animation: hackerSymbols 7s linear infinite;
+}
+
+.data-flow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="20" font-family="monospace" font-size="3" fill="%238B0000" opacity="0.04">DATA</text></svg>') repeat;
+    animation: dataStreams 12s linear infinite;
+}
+
+.security-lines {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="20" font-family="monospace" font-size="4" fill="%2300ff00" opacity="0.03">SEC</text></svg>') repeat;
+    animation: matrixFall 9s linear infinite;
+}
+
+.hacker-matrix {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="20" font-family="monospace" font-size="2" fill="%23ff0000" opacity="0.02">HACK</text></svg>') repeat;
+    animation: codeScroll 15s linear infinite;
+}
+
+.loading-container {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #00ff00;
+    border-radius: 10px;
+}
+
+.loading-numbers {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    opacity: 0.9;
+}
+
+.number {
+    font-size: 1.2rem;
+    font-weight: 900;
+    color: #8B0000;
+    text-shadow: 0 0 6px #8B0000;
+    animation: numberGlow 1s ease-in-out infinite alternate;
+    transform: perspective(1000px) rotateX(15deg);
+    font-family: 'Share Tech Mono', monospace;
+    letter-spacing: 2px;
+}
+
+.loading-title {
+    font-size: 3rem;
+    color: #00ff00;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00ff00;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.loading-subtitle {
+    font-size: 1.5rem;
+    color: #00ff00;
+    margin-bottom: 30px;
+    text-shadow: 0 0 5px #00ff00;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.progress-container {
+    position: relative;
+}
+
+.progress-bar {
+    width: 400px;
+    height: 10px;
+    background: #333;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 0 auto 20px;
+    border: 2px solid #00ff00;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #00ff00;
+    width: 0%;
+    animation: progressLoad 3s ease-in-out forwards;
+}
+
+.progress-text {
+    color: #00ff00;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-shadow: 0 0 5px #00ff00;
+}
+
+/* Logo Reveal */
+#logo-reveal {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3;
+}
+
+.logo-container-3d {
+    text-align: center;
+    position: relative;
+    transform: perspective(1000px) rotateX(15deg);
+}
+
+.main-logo-3d {
+    font-size: 10rem;
+    font-weight: 900;
+    color: #ff0000;
+    text-shadow: 
+        0 0 20px #ff0000,
+        0 0 40px #ff0000,
+        0 0 60px #ff0000,
+        0 0 80px #ff0000,
+        0 0 100px #ff0000;
+    position: relative;
+    z-index: 2;
+    letter-spacing: 18px;
+    text-transform: uppercase;
+    animation: scaryPulse 2s ease-in-out infinite;
+    font-family: 'Orbitron', monospace;
+    filter: drop-shadow(0 0 30px #ff0000);
+}
+
+.logo-effects-3d {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.electric-ring-3d {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid #8B0000;
+    border-radius: 50%;
+    animation: electricRing3D 2s ease-in-out infinite;
+    box-shadow: 0 0 6px #8B0000, inset 0 0 6px #8B0000;
+}
+
+.electric-ring-3d:nth-child(1) {
+    width: 250px;
+    height: 250px;
+    animation-delay: 0s;
+}
+
+.electric-ring-3d:nth-child(2) {
+    width: 350px;
+    height: 350px;
+    animation-delay: 0.5s;
+}
+
+.electric-ring-3d:nth-child(3) {
+    width: 450px;
+    height: 450px;
+    animation-delay: 1s;
+}
+
+.electric-ring-3d:nth-child(4) {
+    width: 550px;
+    height: 550px;
+    animation-delay: 1.5s;
+}
+
+.logo-subtitle {
+    font-size: 2.5rem;
+    color: #ff0000;
+    margin-top: 30px;
+    text-shadow: 
+        0 0 15px #ff0000,
+        0 0 30px #ff0000,
+        0 0 45px #ff0000;
+    letter-spacing: 8px;
+    font-weight: 900;
+    text-transform: uppercase;
+    animation: scaryFlicker 1.5s ease-in-out infinite alternate;
+    font-family: 'Orbitron', monospace;
+}
+
+/* Blood Transition */
+#blood-transition {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 4;
+}
+
+.blood-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, rgba(255, 0, 0, 0.8), rgba(139, 0, 0, 0.9));
+    animation: bloodOverlay 2s ease-in-out forwards;
+}
+
+.blood-drips {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 0 L60 20 L70 40 L60 60 L50 80 L40 60 L30 40 L40 20 Z" fill="%23ff0000" opacity="0.3"/></svg>') repeat;
+    animation: bloodDrips 3s ease-in-out infinite;
+}
+
+/* Login Screen */
+#login-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #000 0%, #1a0000 50%, #000 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    overflow: hidden;
+    will-change: background;
+    transform: translateZ(0);
+    animation: loginScreenPulse 4s ease-in-out infinite;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+@keyframes loginScreenPulse {
+    0%, 100% { 
+        background: linear-gradient(135deg, #000 0%, #1a0000 50%, #000 100%);
+    }
+    50% { 
+        background: linear-gradient(135deg, #1a0000 0%, #000 50%, #1a0000 100%);
+    }
+}
+
+#login-screen::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="20" font-family="monospace" font-size="6" fill="%238B0000" opacity="0.1">HACK</text></svg>') repeat;
+    animation: codeScroll 8s linear infinite;
+    z-index: 1;
+}
+
+#login-screen::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 30% 30%, rgba(139, 0, 0, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 70%, rgba(139, 0, 0, 0.1) 0%, transparent 50%);
+    animation: bloodDrip 6s ease-in-out infinite;
+    z-index: 1;
+}
+
+.login-container {
+    width: 90%;
+    max-width: 800px;
+    background: rgba(0, 0, 0, 0.9);
+    border: 2px solid #00ff00;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+    overflow: hidden;
+    position: relative;
+    margin: 20px auto;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.login-container:hover {
+    transform: none;
+    box-shadow: 0 20px 40px rgba(0, 255, 0, 0.2);
+}
+
+.login-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, transparent, rgba(255, 0, 0, 0.1), transparent);
+    animation: containerScan 4s ease-in-out infinite;
+    z-index: 1;
+    pointer-events: none;
+}
+
+@keyframes containerScan {
+    0% { transform: translateX(-100%) rotate(0deg); }
+    100% { transform: translateX(100%) rotate(180deg); }
+}
+
+.login-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="20" font-family="monospace" font-size="8" fill="%2300ff00" opacity="0.05">01010101</text></svg>') repeat;
+    animation: matrixScroll 20s linear infinite;
+    z-index: -1;
+}
+
+.login-header {
+    text-align: center;
+    padding: 30px 20px;
+    background: rgba(0, 0, 0, 0.8);
+    color: #00ff00;
+    position: relative;
+    border-bottom: 2px solid #00ff00;
+}
+
+.login-logo {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.login-logo .logo-text {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #00ff00;
+    text-shadow: 0 0 10px #00ff00;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.login-logo .logo-electricity {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 30px;
+    height: 30px;
+    background: #00ff00;
+    border-radius: 50%;
+    animation: electricPulse 1s ease-in-out infinite;
+    box-shadow: 0 0 20px #00ff00;
+}
+
+.login-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    text-shadow: 0 0 5px #00ff00;
+    letter-spacing: 2px;
+    color: #00ff00;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.login-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    font-weight: bold;
+    text-shadow: 0 0 3px #00ff00;
+    color: #00ff00;
+    letter-spacing: 1px;
+}
+
+.login-tabs {
+    display: flex;
+    background: rgba(0, 0, 0, 0.8);
+    border-bottom: 2px solid #00ff00;
+    position: relative;
+    z-index: 3;
+}
+
+.forms-wrapper {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 0 0 10px 10px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 20px;
+    background: transparent;
+    border: none;
+    color: #00ff00;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    letter-spacing: 1px;
+}
+
+.tab-btn:hover {
+    background: rgba(0, 255, 0, 0.1);
+    color: #00ff00;
+}
+
+.tab-btn.active {
+    background: rgba(0, 255, 0, 0.2);
+    color: #00ff00;
+    border-bottom: 3px solid #00ff00;
+}
+
+@keyframes tabGlow {
+    0%, 100% { 
+        box-shadow: 0 0 5px #ff0000;
+        opacity: 1;
+    }
+    50% { 
+        box-shadow: 0 0 20px #ff0000, 0 0 30px #ff0000;
+        opacity: 0.8;
+    }
+}
+
+.form-container {
+    display: none;
+    padding: 20px;
+    opacity: 1;
+    transition: none;
+    position: static;
+    width: 100%;
+    height: auto;
+    pointer-events: auto;
+}
+
+.form-container.active {
+    display: block;
+}
+
+.terminal-container {
+    transform: none !important;   /* كان translateZ(0) */
+    will-change: auto;            /* يقلل الضغط على GPU */
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.4); /* أخف */
+  }
+
+.terminal-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, transparent, rgba(0, 255, 0, 0.05), transparent);
+    animation: terminalScan 3s ease-in-out infinite;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.terminal-container:hover {
+    transform: perspective(1000px) rotateX(0deg) translateZ(20px);
+    box-shadow: 0 20px 60px rgba(0, 255, 0, 0.3), inset 0 0 40px rgba(0, 255, 0, 0.2);
+}
+
+@keyframes terminalScan {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+.terminal-header {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #00ff00;
+    position: relative;
+    z-index: 3;
+}
+
+.terminal-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.btn:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 10px currentColor;
+}
+
+.btn.red { 
+    background: #ff0000; 
+    box-shadow: 0 0 5px #ff0000;
+}
+.btn.yellow { 
+    background: #ffff00; 
+    box-shadow: 0 0 5px #ffff00;
+}
+.btn.green { 
+    background: #00ff00; 
+    box-shadow: 0 0 5px #00ff00;
+}
+
+.terminal-title {
+    color: #00ff00;
+    font-weight: bold;
+    font-size: 16px;
+    text-shadow: 0 0 5px #00ff00;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.terminal-body {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 2;
+}
+
+.terminal-line {
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+    position: relative;
+    z-index: 5;
+    transform: none;
+}
+
+.prompt {
+    color: #00ff00;
+    font-weight: bold;
+    font-size: 18px;
+    text-shadow: 0 0 10px #00ff00;
+    min-width: 120px;
+}
+
+.command {
+    color: #ffffff;
+    font-size: 18px;
+    text-shadow: 0 0 5px #ffffff;
+}
+
+.output {
+    color: #00ff00;
+    font-size: 18px;
+    text-shadow: 0 0 10px #00ff00;
+    font-weight: bold;
+}
+
+.terminal-input {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #00ff00;
+    border-radius: 5px;
+    color: #00ff00;
+    font-size: 16px;
+    outline: none;
+    flex: 1;
+    padding: 15px 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+    cursor: text;
+    position: relative;
+    z-index: 10;
+    text-transform: none;
+    letter-spacing: 1px;
+}
+
+.terminal-input:hover {
+    background: rgba(0, 255, 0, 0.05);
+    border-color: #00cc00;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.6);
+}
+
+.terminal-input:focus {
+    background: rgba(0, 255, 0, 0.1);
+    border-color: #ff0000;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.7);
+    transform: scale(1.02);
+}
+
+.terminal-input::placeholder {
+    color: rgba(0, 255, 0, 0.7);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.terminal-btn {
+    background: #00ff00;
+    color: #000;
+    border: 2px solid #00ff00;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+    position: relative;
+    z-index: 10;
+}
+
+.terminal-btn:hover {
+    background: linear-gradient(45deg, #00cc00, #00ff00);
+    box-shadow: 0 0 30px rgba(0, 255, 0, 0.8);
+    transform: scale(1.05);
+}
+
+.terminal-form {
+    margin-top: 20px;
+}
+
+.error-message {
+    color: #ff0000;
+    margin-top: 15px;
+    text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+    background: rgba(255, 0, 0, 0.1);
+    border: 1px solid #ff0000;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Main Website */
+#main-website {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #000 0%, #1a0000 50%, #000 100%);
+    position: relative;
+    overflow-x: hidden;
+    will-change: background;
+    transform: translateZ(0);
+    animation: mainWebsitePulse 6s ease-in-out infinite;
+}
+
+@keyframes mainWebsitePulse {
+    0%, 100% { 
+        background: linear-gradient(135deg, #000 0%, #1a0000 50%, #000 100%);
+    }
+    33% { 
+        background: linear-gradient(135deg, #1a0000 0%, #000 50%, #1a0000 100%);
+    }
+    66% { 
+        background: linear-gradient(135deg, #000 0%, #1a0000 50%, #000 100%);
+    }
+}
+
+/* 3D Background Effects */
+.background-3d {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.floating-cubes {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="20" y="20" width="10" height="10" fill="%23ff0000" opacity="0.1" transform="rotate(45 25 25)"/></svg>') repeat;
+    animation: floatingCubes 20s linear infinite;
+}
+
+.hacker-symbols {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text x="50" y="50" font-family="monospace" font-size="8" fill="%2300ff00" opacity="0.05" text-anchor="middle">HACK</text></svg>') repeat;
+    animation: hackerSymbols 15s linear infinite;
+}
+
+.cyber-grid {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: 
+        linear-gradient(90deg, rgba(0, 255, 0, 0.03) 1px, transparent 1px),
+        linear-gradient(rgba(0, 255, 0, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    animation: cyberGrid 10s linear infinite;
+}
+
+.data-streams {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M0 0 L100 100 M0 100 L100 0" stroke="%23ff0000" stroke-width="0.5" opacity="0.05"/></svg>') repeat;
+    animation: dataStreams 25s linear infinite;
+}
+
+.security-particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="1" fill="%2300ff00" opacity="0.03"/></svg>') repeat;
+    animation: floatingCubes 30s linear infinite;
+}
+
+.hacker-waves {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M0 50 Q25 25 50 50 T100 50" stroke="%238B0000" stroke-width="0.3" opacity="0.04"/></svg>') repeat;
+    animation: hackerSymbols 20s linear infinite;
+}
+
+.cyber-rings {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="20" fill="none" stroke="%23A52A2A" stroke-width="0.2" opacity="0.03"/></svg>') repeat;
+    animation: cyberGrid 35s linear infinite;
+}
+
+/* Navigation */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid #ff0000;
+    z-index: 1000;
+    padding: 10px 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.nav-logo {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #8B0000;
+    text-shadow: 0 0 8px #8B0000, 0 0 15px #8B0000;
+    animation: logoGlow 2s ease-in-out infinite alternate;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.logo-text:hover {
+    color: #A52A2A;
+    text-shadow: 0 0 12px #A52A2A, 0 0 20px #A52A2A;
+    transform: scale(1.05);
+}
+
+.logo-electricity {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 20px;
+    height: 20px;
+    background: #8B0000;
+    border-radius: 50%;
+    animation: electricPulse 1s ease-in-out infinite;
+    transition: all 0.3s ease;
+}
+
+.logo-text:hover + .logo-electricity {
+    background: #A52A2A;
+    box-shadow: 0 0 10px #A52A2A;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-link {
+    color: #00ff00;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 10px 0;
+}
+
+.nav-link:hover {
+    color: #ff0000;
+    text-shadow: 0 0 10px #ff0000;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #ff0000;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.admin-link {
+    color: #ff6600 !important;
+}
+
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background: #00ff00;
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    transform: perspective(1000px);
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.code-matrix {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="20" font-family="monospace" font-size="8" fill="%2300ff00" opacity="0.1">01010101</text></svg>') repeat;
+    animation: matrixScroll 20s linear infinite;
+}
+
+.electric-effects {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 20% 50%, rgba(255, 0, 0, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(0, 255, 0, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(255, 100, 0, 0.1) 0%, transparent 50%);
+    animation: electricFlow 3s ease-in-out infinite alternate;
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 1;
+}
+
+.logo-container {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.main-logo {
+    font-size: 8rem;
+    font-weight: 900;
+    color: #ff0000;
+    text-shadow: 0 0 30px #ff0000, 0 0 60px #ff0000, 0 0 90px #ff0000;
+    animation: logoPulse 2s ease-in-out infinite, logoGlow 3s ease-in-out infinite;
+    position: relative;
+    z-index: 2;
+    transform: perspective(1000px) rotateX(5deg) translateZ(50px);
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform, text-shadow;
+    cursor: pointer;
+}
+
+.main-logo:hover {
+    transform: perspective(1000px) rotateX(0deg) translateZ(100px) scale(1.1);
+    text-shadow: 0 0 50px #ff0000, 0 0 100px #ff0000, 0 0 150px #ff0000, 0 0 200px #ff0000;
+    animation: logoPulse 1s ease-in-out infinite, logoGlow 1.5s ease-in-out infinite;
+}
+
+.logo-effects {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.electric-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 2px solid #00ff00;
+    border-radius: 50%;
+    animation: electricRing 2s ease-in-out infinite;
+}
+
+.electric-ring:nth-child(1) {
+    width: 200px;
+    height: 200px;
+    animation-delay: 0s;
+}
+
+.electric-ring:nth-child(2) {
+    width: 300px;
+    height: 300px;
+    animation-delay: 0.5s;
+}
+
+.electric-ring:nth-child(3) {
+    width: 400px;
+    height: 400px;
+    animation-delay: 1s;
+}
+
+.hero-title {
+    font-size: 3rem;
+    color: #00ff00;
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px #00ff00;
+    animation: titleGlow 3s ease-in-out infinite alternate;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin-bottom: 40px;
+    opacity: 0.8;
+}
+
+.hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #ff0000;
+    text-shadow: 0 0 15px #ff0000;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    font-size: 1rem;
+    color: #00ff00;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Sections */
+.section {
+    padding: 100px 0;
+    position: relative;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 3rem;
+    text-align: center;
+    color: #ff0000;
+    margin-bottom: 60px;
+    text-shadow: 0 0 20px #ff0000;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, #ff0000, #00ff00, #ff0000);
+}
+
+/* Programming Section */
+.programming-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.programming-card {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #00ff00;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    overflow: hidden;
+    transform: perspective(1000px) rotateX(2deg);
+    will-change: transform, box-shadow;
+}
+
+.programming-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 255, 0, 0.1), transparent);
+    transition: left 0.5s ease;
+}
+
+.programming-card:hover::before {
+    left: 100%;
+}
+
+.programming-card:hover {
+    transform: perspective(1000px) rotateX(0deg) translateY(-20px) translateZ(30px);
+    box-shadow: 0 30px 60px rgba(0, 255, 0, 0.5), 0 0 100px rgba(0, 255, 0, 0.3);
+    border-color: #ff0000;
+}
+
+.card-icon {
+    font-size: 3rem;
+    color: #00ff00;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px #00ff00;
+}
+
+.programming-card h3 {
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.programming-card p {
+    color: #cccccc;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.video-container {
+    width: 100%;
+    height: 200px;
+    background: #000;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #333;
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Cybersecurity Section */
+.cybersecurity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.cybersecurity-card {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #ff0000;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    overflow: hidden;
+    transform: perspective(1000px) rotateX(2deg);
+    will-change: transform, box-shadow;
+}
+
+.cybersecurity-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 0, 0, 0.1), transparent);
+    transition: left 0.5s ease;
+}
+
+.cybersecurity-card:hover::before {
+    left: 100%;
+}
+
+.cybersecurity-card:hover {
+    transform: perspective(1000px) rotateX(0deg) translateY(-20px) translateZ(30px);
+    box-shadow: 0 30px 60px rgba(255, 0, 0, 0.5), 0 0 100px rgba(255, 0, 0, 0.3);
+    border-color: #00ff00;
+}
+
+.cybersecurity-card .card-icon {
+    color: #ff0000;
+    text-shadow: 0 0 15px #ff0000;
+}
+
+/* Tools Section */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.tool-card {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #00ff00;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.tool-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 255, 0, 0.1), transparent);
+    transition: left 0.5s ease;
+    z-index: 1;
+}
+
+.tool-card:hover::before {
+    left: 100%;
+}
+
+.tool-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 255, 0, 0.3);
+    border-color: #ff0000;
+}
+
+.tool-header {
+    background: linear-gradient(45deg, #ff0000, #ff6600);
+    color: #000;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.tool-header i {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    display: block;
+    text-shadow: 0 0 10px #000;
+}
+
+.tool-header h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-shadow: 0 0 10px #000;
+}
+
+.tool-content {
+    padding: 30px;
+    position: relative;
+    z-index: 2;
+}
+
+.tool-tabs, .encryption-tabs {
+    display: flex;
+    margin-bottom: 20px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tool-tab {
+    flex: 1;
+    padding: 15px;
+    background: transparent;
+    border: none;
+    color: #00ff00;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tool-tab:hover {
+    background: rgba(0, 255, 0, 0.1);
+    color: #ffffff;
+}
+
+.tool-tab.active {
+    background: #00ff00;
+    color: #000;
+    text-shadow: 0 0 10px #000;
+}
+
+.tool-panel {
+    display: none;
+}
+
+.tool-panel.active {
+    display: block;
+}
+
+.tool-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(45deg, #ff0000, #ff6600);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.tool-btn:hover {
+    background: linear-gradient(45deg, #ff6600, #ff0000);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    transform: translateY(-2px);
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #00ff00;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #00ff00;
+}
+
+.password-result {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.password-result input {
+    flex: 1;
+}
+
+.copy-btn {
+    padding: 10px 20px;
+    background: #00ff00;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.copy-btn:hover {
+    background: #00cc00;
+    box-shadow: 0 0 10px #00ff00;
+}
+
+.scan-results, .analysis-results {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid #00ff00;
+    border-radius: 10px;
+    padding: 15px;
+    min-height: 100px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 12px;
+    color: #00ff00;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.scan-results::-webkit-scrollbar, .analysis-results::-webkit-scrollbar {
+    width: 8px;
+}
+
+.scan-results::-webkit-scrollbar-track, .analysis-results::-webkit-scrollbar-track {
+    background: #000;
+}
+
+.scan-results::-webkit-scrollbar-thumb, .analysis-results::-webkit-scrollbar-thumb {
+    background: #00ff00;
+    border-radius: 4px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    color: #00ff00;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid #00ff00;
+    border-radius: 5px;
+    color: #ffffff;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #ff0000;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+.encrypt-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(45deg, #ff0000, #ff6600);
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.encrypt-btn:hover {
+    background: linear-gradient(45deg, #ff6600, #ff0000);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    transform: translateY(-2px);
+}
+
+.result-group {
+    margin-top: 20px;
+}
+
+.result-group textarea {
+    background: rgba(0, 0, 0, 0.7);
+    border-color: #ff0000;
+    color: #00ff00;
+    font-family: 'Share Tech Mono', monospace;
+    min-height: 100px;
+}
+
+/* Admin Section */
+.admin-section {
+    background: rgba(0, 0, 0, 0.9);
+    border-top: 3px solid #ff6600;
+}
+
+.admin-dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.admin-stat {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #ff6600;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.admin-stat h3 {
+    color: #00ff00;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.admin-stat span {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #ff6600;
+    text-shadow: 0 0 10px #ff6600;
+}
+
+.admin-controls {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #00ff00;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.admin-controls h3 {
+    color: #ff0000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.control-group {
+    margin-bottom: 15px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.control-group input,
+.control-group select {
+    flex: 1;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid #00ff00;
+    border-radius: 5px;
+    color: #ffffff;
+    font-family: 'Share Tech Mono', monospace;
+}
+
+.control-group button {
+    padding: 10px 20px;
+    background: #ff0000;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.control-group button:hover {
+    background: #ff6600;
+    box-shadow: 0 0 10px #ff6600;
+}
+
+.user-activity {
+    grid-column: 1 / -1;
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #00ff00;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.user-activity h3 {
+    color: #ff0000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.activity-log {
+    max-height: 300px;
+    overflow-y: auto;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+    border-radius: 5px;
+    padding: 15px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 12px;
+}
+
+.activity-log::-webkit-scrollbar {
+    width: 8px;
+}
+
+.activity-log::-webkit-scrollbar-track {
+    background: #000;
+}
+
+.activity-log::-webkit-scrollbar-thumb {
+    background: #00ff00;
+    border-radius: 4px;
+}
+
+/* utility class used by script.js to hide overlays reliably */
+.hidden {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    opacity: 0 !important;
+  }
+/* Animations */
+@keyframes loadingPulse {
+    0%, 100% { 
+        background: linear-gradient(45deg, #000, #1a0000, #000);
+        transform: scale(1);
+    }
+    50% { 
+        background: linear-gradient(45deg, #1a0000, #000, #1a0000);
+        transform: scale(1.001);
+    }
+}
+
+@keyframes matrixFall {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(100vh); }
+}
+
+@keyframes numberGlow {
+    0% { text-shadow: 0 0 8px #8B0000, 0 0 15px #8B0000, 0 0 20px #8B0000; }
+    100% { text-shadow: 0 0 12px #8B0000, 0 0 20px #8B0000, 0 0 25px #8B0000; }
+}
+
+@keyframes textFlicker {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+}
+
+@keyframes progressLoad {
+    0% { width: 0%; }
+    100% { width: 100%; }
+}
+
+@keyframes logoGlow {
+    0% { text-shadow: 0 0 8px #8B0000, 0 0 15px #8B0000; }
+    100% { text-shadow: 0 0 12px #8B0000, 0 0 20px #8B0000; }
+}
+
+@keyframes electricPulse {
+    0%, 100% { transform: scale(1); opacity: 0.8; }
+    50% { transform: scale(1.1); opacity: 0.6; }
+}
+
+@keyframes matrixScroll {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(100vh); }
+}
+
+@keyframes electricFlow {
+    0% { opacity: 0.002; }
+    100% { opacity: 0.004; }
+}
+
+@keyframes logoPulse {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.00005); }
+}
+
+@keyframes electricRing {
+    0% { transform: translate(-50%, -50%) scale(0.8); opacity: 0.04; }
+    100% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.0002; }
+}
+
+@keyframes titleGlow {
+    0% { text-shadow: 0 0 0.2px #8B0000; }
+    100% { text-shadow: 0 0 0.5px #8B0000, 0 0 1px #8B0000; }
+}
+
+/* New Loading Animations */
+@keyframes codeScroll {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(100vh); }
+}
+
+@keyframes bloodDrip {
+    0%, 100% { opacity: 0.0003; }
+    50% { opacity: 0.001; }
+}
+
+@keyframes subtitleGlow {
+    0% { text-shadow: 0 0 0.05px #A52A2A; }
+    100% { text-shadow: 0 0 0.2px #A52A2A, 0 0 0.3px #A52A2A; }
+}
+
+@keyframes logo3DPulse {
+    0% { 
+        transform: perspective(1000px) rotateY(15deg) scale(1);
+        text-shadow: 0 0 0.2px #8B0000, 0 0 0.5px #8B0000, 0 0 1px #8B0000;
+        filter: drop-shadow(0 0 0.02px #8B0000);
+    }
+    100% { 
+        transform: perspective(1000px) rotateY(15deg) scale(1.00002);
+        text-shadow: 0 0 0.3px #8B0000, 0 0 1px #8B0000, 0 0 2px #8B0000;
+        filter: drop-shadow(0 0 0.05px #8B0000);
+    }
+}
+
+@keyframes logoGradient {
+    0% { 
+        background-position: 0% 50%;
+    }
+    50% { 
+        background-position: 100% 50%;
+    }
+    100% { 
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes electricRing3D {
+    0% { 
+        transform: translate(-50%, -50%) scale(0.8) rotate(0deg);
+        opacity: 0.03;
+        border-color: #8B0000;
+    }
+    100% { 
+        transform: translate(-50%, -50%) scale(1.2) rotate(360deg);
+        opacity: 0.0001;
+        border-color: #A52A2A;
+    }
+}
+
+@keyframes bloodOverlay {
+    0% { 
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    50% { 
+        opacity: 0.04;
+        transform: scale(1);
+    }
+    100% { 
+        opacity: 0;
+        transform: scale(1.0001);
+    }
+}
+
+@keyframes bloodDrips {
+    0% { 
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    50% { 
+        opacity: 0.001;
+    }
+    100% { 
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+
+/* 3D Background Animations */
+@keyframes floatingCubes {
+    0% { 
+        transform: translateY(0) rotate(0deg);
+    }
+    100% { 
+        transform: translateY(-100vh) rotate(360deg);
+    }
+}
+
+@keyframes hackerSymbols {
+    0% { 
+        transform: translateX(0) rotate(0deg);
+    }
+    100% { 
+        transform: translateX(-100vw) rotate(180deg);
+    }
+}
+
+@keyframes cyberGrid {
+    0% { 
+        transform: translate(0, 0);
+    }
+    100% { 
+        transform: translate(50px, 50px);
+    }
+}
+
+@keyframes dataStreams {
+    0% { 
+        transform: translateX(0) skew(0deg);
+    }
+    100% { 
+        transform: translateX(-100vw) skew(5deg);
+    }
+}
+
+@keyframes particleBurst {
+    0% { 
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+    }
+    100% { 
+        transform: translate(var(--x, 0), var(--y, 0)) scale(0);
+        opacity: 0;
+    }
+}
+
+@keyframes titlePulse {
+    0%, 100% { 
+        transform: scale(1);
+        text-shadow: 
+            0 0 20px #ff0000, 
+            0 0 40px #ff0000, 
+            0 0 60px #ff0000,
+            0 0 80px #ff0000,
+            0 0 100px #ff0000;
+    }
+    50% { 
+        transform: scale(1.05);
+        text-shadow: 
+            0 0 30px #ff0000, 
+            0 0 60px #ff0000, 
+            0 0 90px #ff0000,
+            0 0 120px #ff0000,
+            0 0 150px #ff0000;
+    }
+}
+
+@keyframes subtitlePulse {
+    0%, 100% { 
+        transform: scale(1);
+        text-shadow: 
+            0 0 15px #00ff00, 
+            0 0 30px #00ff00, 
+            0 0 45px #00ff00;
+    }
+    50% { 
+        transform: scale(1.03);
+        text-shadow: 
+            0 0 25px #00ff00, 
+            0 0 50px #00ff00, 
+            0 0 75px #00ff00;
+    }
+}
+
+@keyframes textPulse {
+    0%, 100% { 
+        transform: scale(1);
+        text-shadow: 
+            0 0 15px #00ff00,
+            0 0 30px #00ff00,
+            0 0 45px #00ff00;
+    }
+    50% { 
+        transform: scale(1.02);
+        text-shadow: 
+            0 0 25px #00ff00,
+            0 0 50px #00ff00,
+            0 0 75px #00ff00;
+    }
+}
+
+@keyframes progressGlow {
+    0%, 100% { 
+        box-shadow: 
+            0 0 20px #ff0000,
+            0 0 40px #ff0000,
+            inset 0 0 10px rgba(255, 255, 255, 0.2);
+    }
+    50% { 
+        box-shadow: 
+            0 0 30px #ff0000,
+            0 0 60px #ff0000,
+            inset 0 0 15px rgba(255, 255, 255, 0.3);
+    }
+}
+
+@keyframes progressScan {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+@keyframes logoExplosion {
+    0%, 100% { 
+        transform: perspective(1000px) rotateY(15deg) scale(1);
+        text-shadow: 
+            0 0 30px #ff0000, 
+            0 0 60px #ff0000, 
+            0 0 90px #ff0000,
+            0 0 120px #ff0000,
+            0 0 150px #ff0000;
+    }
+    50% { 
+        transform: perspective(1000px) rotateY(15deg) scale(1.1);
+        text-shadow: 
+            0 0 50px #ff0000, 
+            0 0 100px #ff0000, 
+            0 0 150px #ff0000,
+            0 0 200px #ff0000,
+            0 0 250px #ff0000;
+    }
+}
+
+@keyframes subtitleExplosion {
+    0%, 100% { 
+        transform: scale(1);
+        text-shadow: 
+            0 0 20px #00ff00, 
+            0 0 40px #00ff00, 
+            0 0 60px #00ff00,
+            0 0 80px #00ff00;
+    }
+    50% { 
+        transform: scale(1.05);
+        text-shadow: 
+            0 0 40px #00ff00, 
+            0 0 80px #00ff00, 
+            0 0 120px #00ff00,
+            0 0 160px #00ff00;
+    }
+}
+
+@keyframes scaryPulse {
+    0%, 100% { 
+        transform: scale(1);
+        text-shadow: 
+            0 0 20px #ff0000,
+            0 0 40px #ff0000,
+            0 0 60px #ff0000,
+            0 0 80px #ff0000,
+            0 0 100px #ff0000;
+        filter: drop-shadow(0 0 30px #ff0000);
+    }
+    50% { 
+        transform: scale(1.1);
+        text-shadow: 
+            0 0 40px #ff0000,
+            0 0 80px #ff0000,
+            0 0 120px #ff0000,
+            0 0 160px #ff0000,
+            0 0 200px #ff0000;
+        filter: drop-shadow(0 0 60px #ff0000);
+    }
+}
+
+@keyframes scaryFlicker {
+    0%, 100% { 
+        opacity: 1;
+        text-shadow: 
+            0 0 15px #ff0000,
+            0 0 30px #ff0000,
+            0 0 45px #ff0000;
+    }
+    50% { 
+        opacity: 0.8;
+        text-shadow: 
+            0 0 30px #ff0000,
+            0 0 60px #ff0000,
+            0 0 90px #ff0000;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    /* Navigation */
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: rgba(0, 0, 0, 0.98);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+        padding: 20px 0;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    /* Main Logo */
+    .main-logo {
+        font-size: 4rem;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    /* Loading Screen Mobile */
+    .main-logo-3d {
+        font-size: 6rem !important;
+        letter-spacing: 8px !important;
+    }
+
+    .loading-title {
+        font-size: 2.5rem !important;
+        letter-spacing: 4px !important;
+        margin-bottom: 15px !important;
+    }
+
+    .loading-subtitle {
+        font-size: 1.3rem !important;
+        letter-spacing: 3px !important;
+        margin-bottom: 30px !important;
+    }
+
+    .progress-bar {
+        width: 90% !important;
+        max-width: 350px !important;
+        height: 12px !important;
+    }
+
+    .progress-text {
+        font-size: 1.2rem !important;
+        letter-spacing: 2px !important;
+    }
+
+    .logo-subtitle {
+        font-size: 2rem !important;
+        letter-spacing: 6px !important;
+        margin-top: 25px !important;
+    }
+
+    .number {
+        font-size: 1rem !important;
+        letter-spacing: 1px !important;
+    }
+
+    /* Hero Stats */
+    .hero-stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Tools Grid */
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .control-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    /* Login Screen Mobile */
+    .login-container {
+        width: 98% !important;
+        margin: 10px !important;
+        border-radius: 0 !important;
+        max-height: 94vh;
+    }
+
+    .login-header {
+        padding: 30px 20px !important;
+    }
+
+    .login-header h1 {
+        font-size: 2.5rem !important;
+        letter-spacing: 3px !important;
+        margin-bottom: 15px !important;
+    }
+
+    .login-header p {
+        font-size: 1.3rem !important;
+        letter-spacing: 1px !important;
+    }
+
+    .login-logo .logo-text {
+        font-size: 5rem !important;
+        letter-spacing: 4px !important;
+    }
+
+    .tab-btn {
+        padding: 20px 15px !important;
+        font-size: 1.2rem !important;
+        letter-spacing: 1px !important;
+    }
+
+    .forms-wrapper {
+        min-height: 500px !important;
+        padding: 15px !important;
+    }
+
+    .terminal-container {
+        width: 98% !important;
+        margin: 15px auto !important;
+        border-radius: 0 !important;
+    }
+
+    .terminal-header {
+        padding: 15px 20px !important;
+    }
+
+    .terminal-title {
+        font-size: 16px !important;
+        letter-spacing: 1px !important;
+    }
+
+    .terminal-body {
+        padding: 25px !important;
+        min-height: 400px !important;
+    }
+
+    .terminal-input {
+        font-size: 16px !important;
+        padding: 15px 20px !important;
+        letter-spacing: 0.5px !important;
+    }
+
+    .terminal-btn {
+        font-size: 16px !important;
+        padding: 15px 25px !important;
+        letter-spacing: 1px !important;
+    }
+
+    .prompt, .command, .output {
+        font-size: 16px !important;
+    }
+
+    .terminal-line {
+        margin-bottom: 20px !important;
+        gap: 15px !important;
+        padding: 10px 0 !important;
+    }
+
+    .error-message {
+        font-size: 16px !important;
+        padding: 8px !important;
+        margin-top: 10px !important;
+    }
+
+    .checkbox-group {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Main Logo */
+    .main-logo {
+        font-size: 3rem;
+    }
+
+    .hero-title {
+        font-size: 1.5rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    /* Loading Screen Small Mobile */
+    .main-logo-3d {
+        font-size: 4rem !important;
+        letter-spacing: 5px !important;
+    }
+
+    .loading-title {
+        font-size: 2rem !important;
+        letter-spacing: 3px !important;
+    }
+
+    .loading-subtitle {
+        font-size: 1.1rem !important;
+        letter-spacing: 2px !important;
+    }
+
+    .progress-bar {
+        width: 95% !important;
+        max-width: 300px !important;
+        height: 10px !important;
+    }
+
+    .logo-subtitle {
+        font-size: 1.5rem !important;
+        letter-spacing: 4px !important;
+    }
+
+    .number {
+        font-size: 0.9rem !important;
+    }
+
+    /* Login Screen Small Mobile */
+    .login-header h1 {
+        font-size: 2rem !important;
+        letter-spacing: 2px !important;
+    }
+
+    .login-header p {
+        font-size: 1.1rem !important;
+    }
+
+    .login-logo .logo-text {
+        font-size: 4rem !important;
+        letter-spacing: 3px !important;
+    }
+
+    .tab-btn {
+        padding: 15px 10px !important;
+        font-size: 1rem !important;
+    }
+
+    .terminal-input {
+        font-size: 14px !important;
+        padding: 12px 15px !important;
+    }
+
+    .terminal-btn {
+        font-size: 14px !important;
+        padding: 12px 20px !important;
+    }
+
+    .prompt, .command, .output {
+        font-size: 14px !important;
+    }
+
+    /* Grids */
+    .programming-grid,
+    .cybersecurity-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mixed-case accent and glitch-like layers */
+.main-logo-3d {
+    text-transform: none;
+}
+.main-logo-3d span.upper { text-transform: uppercase; }
+.main-logo-3d span.lower { text-transform: lowercase; }
+
+/* Glitch effect (lightweight) */
+.loading-title {
+    position: relative;
+}
+.loading-title::before,
+.loading-title::after {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #ff0000;
+    opacity: 0.25;
+    pointer-events: none;
+}
+.loading-title::before { transform: translate(2px, 0); filter: blur(0.5px); }
+.loading-title::after { transform: translate(-2px, 0); filter: blur(0.5px); }
+
+/* Extra visual accents for loading */
+.loading-numbers { filter: drop-shadow(0 0 4px #8B0000); }
+.progress-bar { box-shadow: 0 0 12px rgba(0,255,0,0.2) inset; }
+
+/* Hard stop any transforms on form UIs */
+.terminal-container, .terminal-body, .terminal-line, .form-container, .login-container {
+    transform: none !important;
+}
+.tab-btn:hover { transform: none !important; }
+
+/* Staged reveal (3s total) */
+.form-container {
+    min-width: 350px;
+    max-width: 450px;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+  }
+
+.form-container:not(.active) {
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+  }
+.form-container.active .terminal-header { opacity: 0; animation: headerReveal 0.5s 0.5s ease forwards; }
+.form-container.active .terminal-line { opacity: 0; }
+.form-container.active .terminal-line:nth-of-type(1) { animation: lineReveal 0.4s 1.0s ease forwards; }
+.form-container.active .terminal-line:nth-of-type(2) { animation: lineReveal 0.4s 1.3s ease forwards; }
+.form-container.active .terminal-line:nth-of-type(3) { animation: lineReveal 0.4s 1.6s ease forwards; }
+.form-container.active .terminal-form { opacity: 0; animation: formFieldsReveal 0.6s 2.0s ease forwards; }
+
+@keyframes formReveal { from { opacity: 0; } to { opacity: 1; } }
+@keyframes headerReveal { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes lineReveal { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes formFieldsReveal { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Ensure inputs are clickable */
+#register-form-container .terminal-input,
+#register-form-container input,
+#register-form-container textarea {
+    pointer-events: auto;
+    position: relative;
+    z-index: 5;
+}
+
+/* Make sure nothing overlays inputs unintentionally */
+#register-form-container .terminal-body { position: relative; z-index: 4; }
+#register-form-container .terminal-header { position: relative; z-index: 4; }
+
+/* Prevent decorative layers from intercepting clicks */
+#login-screen::before,
+#login-screen::after,
+.login-container::before,
+.login-container::after {
+    pointer-events: none;
+}
+
+/* Ensure all form content accepts clicks */
+.form-container,
+.form-container * { pointer-events: auto; }
+
+/* Larger tap targets on mobile */
+@media (max-width: 480px) {
+    .terminal-input { padding: 16px 18px; font-size: 16px; }
+    .terminal-btn { padding: 16px 22px; font-size: 16px; }
+}
